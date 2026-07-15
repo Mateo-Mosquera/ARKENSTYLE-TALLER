@@ -5,3 +5,11 @@
 body{
     background-color: rgb(238, 255, 0);
 }
+
+*{
+    font-family: 'Roboto', sans-serif;
+}
+
+.mi_titulo_hero{
+    font-family: "Bevan", serif;
+}
